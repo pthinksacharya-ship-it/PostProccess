@@ -1,0 +1,11 @@
+[2025-08-25 16:01:38] ERROR: Path does not exist: C:/Users/sappann/Desktop/New folder
+[2025-08-25 16:01:38] INFO: Configuration loaded: EG Bin Size = 8 MB, HO/HP Bin Size = 10 MB, Number of HO/HP bin files filtered is = 5
+[2025-08-25 16:01:48] ERROR: Path does not exist: C:/Users/sappann/Desktop/New folder
+[2025-08-25 16:01:58] ERROR: Path does not exist: C:/Users/sappann/Desktop/New folder
+[2025-08-25 16:02:04] INFO: All items selected.
+[2025-08-25 16:02:08] ERROR: Path does not exist: C:/Users/sappann/Desktop/New folder
+[2025-08-25 16:02:10] ERROR: Error saving configuration during exit: 'str' object has no attribute 'exists'
+[2025-08-25 16:04:20] ERROR: Path does not exist: C:/Users/sappann/Desktop/New folder
+[2025-08-25 16:04:20] INFO: Configuration loaded: EG Bin Size = 8 MB, HO/HP Bin Size = 10 MB, Number of HO/HP bin files filtered is = 5
+[2025-08-25 16:04:30] ERROR: Path does not exist: C:/Users/sappann/Desktop/New folder
+[2025-08-25 16:04:34] ERROR: Error saving configuration during exit: 'str' object has no attribute 'exists'

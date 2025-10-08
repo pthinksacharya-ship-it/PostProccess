@@ -1,0 +1,310 @@
+2025-09-15 16:56:01,199 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-15 16:56:01,200 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 902.bin, ending bin file : 1351.bin
+2025-09-15 16:56:01,427 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-15 16:56:01,428 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-15 16:56:07,790 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-15 16:56:07,795 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-15 16:56:07,795 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-15 16:56:07,804 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-15 16:56:07,822 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1063799546_20250707_174030_0.json saved.
+2025-09-15 16:56:07,902 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1063799546_20250707_174030_0.csv saved.
+2025-09-15 16:56:21,723 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-15 16:56:21,723 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 935.bin, ending bin file : 1387.bin
+2025-09-15 16:56:21,732 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-15 16:56:21,733 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-15 16:56:28,331 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-15 16:56:28,337 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-15 16:56:28,338 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-15 16:56:28,368 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-15 16:56:28,416 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1069646936_20250707_190333_0.json saved.
+2025-09-15 16:56:28,631 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1069646936_20250707_190333_0.csv saved.
+2025-09-23 15:12:29,615 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:12:29,616 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 3.bin, ending bin file : 2587.bin
+2025-09-23 15:12:29,816 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:12:29,817 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:12:35,192 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:12:35,199 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:12:35,199 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:12:35,205 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:12:35,222 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1017534443_20250707_113941_0.json saved.
+2025-09-23 15:12:35,318 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1017534443_20250707_113941_0.csv saved.
+2025-09-23 15:12:51,534 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:12:51,534 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 89.bin, ending bin file : 3366.bin
+2025-09-23 15:12:51,555 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:12:51,556 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:12:58,878 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:12:58,885 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:12:58,885 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:12:58,893 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:12:58,914 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1019518843_20250707_111314_0.json saved.
+2025-09-23 15:12:59,021 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1019518843_20250707_111314_0.csv saved.
+2025-09-23 15:13:12,515 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:13:12,516 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 1763.bin, ending bin file : 4244.bin
+2025-09-23 15:13:12,527 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:13:12,528 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:13:57,628 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:13:57,635 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:13:57,635 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:13:57,670 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:13:57,809 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1058127381_20250707_173639_0.json saved.
+2025-09-23 15:13:58,382 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1058127381_20250707_173639_0.csv saved.
+2025-09-23 15:14:11,440 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:14:11,441 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 2529.bin, ending bin file : 2976.bin
+2025-09-23 15:14:11,458 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:14:11,458 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:14:19,874 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:14:19,889 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:14:19,889 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:14:19,905 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:14:19,935 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1058392969_20250707_184655_0.json saved.
+2025-09-23 15:14:20,070 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1058392969_20250707_184655_0.csv saved.
+2025-09-23 15:14:32,218 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:14:32,218 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 902.bin, ending bin file : 1351.bin
+2025-09-23 15:14:32,229 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:14:32,229 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:14:40,190 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:14:40,198 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:14:40,198 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:14:40,217 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:14:40,249 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1063799546_20250707_174030_0.json saved.
+2025-09-23 15:14:40,398 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1063799546_20250707_174030_0.csv saved.
+2025-09-23 15:14:53,822 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:14:53,823 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 935.bin, ending bin file : 1387.bin
+2025-09-23 15:14:53,835 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:14:53,835 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:15:02,628 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:15:02,634 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:15:02,635 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:15:02,648 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:15:02,674 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1069646936_20250707_190333_0.json saved.
+2025-09-23 15:15:02,809 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1069646936_20250707_190333_0.csv saved.
+2025-09-23 15:15:15,656 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:15:15,656 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 3947.bin, ending bin file : 4398.bin
+2025-09-23 15:15:15,666 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:15:15,667 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:15:23,920 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:15:23,926 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:15:23,927 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:15:23,939 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:15:23,971 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1074504667_20250707_165214_0.json saved.
+2025-09-23 15:15:24,105 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1074504667_20250707_165214_0.csv saved.
+2025-09-23 15:15:35,851 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:15:35,852 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 98.bin, ending bin file : 2412.bin
+2025-09-23 15:15:35,861 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:15:35,862 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:15:40,111 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:15:40,115 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:15:40,116 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:15:40,121 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:15:40,135 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1083114150_20250707_104857_0.json saved.
+2025-09-23 15:15:40,196 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1083114150_20250707_104857_0.csv saved.
+2025-09-23 15:15:52,115 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:15:52,115 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 1752.bin, ending bin file : 2206.bin
+2025-09-23 15:15:52,127 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:15:52,128 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:16:00,406 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:16:00,412 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:16:00,413 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:16:00,426 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:16:00,453 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1086683681_20250707_185927_0.json saved.
+2025-09-23 15:16:00,569 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1086683681_20250707_185927_0.csv saved.
+2025-09-23 15:16:12,979 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:16:12,980 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 741.bin, ending bin file : 1892.bin
+2025-09-23 15:16:12,990 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:16:12,991 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:16:28,456 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:16:28,464 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:16:28,464 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:16:28,488 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:16:28,539 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1088572670_20250707_190104_0.json saved.
+2025-09-23 15:16:28,769 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1088572670_20250707_190104_0.csv saved.
+2025-09-23 15:16:40,417 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:16:40,417 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 61.bin, ending bin file : 182.bin
+2025-09-23 15:16:40,431 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:16:40,432 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:16:40,662 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:16:40,665 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:16:40,665 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:16:40,668 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:16:40,670 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1103824394_20250707_122333_0.json saved.
+2025-09-23 15:16:40,681 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1103824394_20250707_122333_0.csv saved.
+2025-09-23 15:16:51,172 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:16:51,172 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 26.bin, ending bin file : 2631.bin
+2025-09-23 15:16:51,184 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:16:51,185 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:16:54,902 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:16:54,908 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:16:54,909 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:16:54,914 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:16:54,928 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1114463408_20250707_115545_0.json saved.
+2025-09-23 15:16:54,987 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1114463408_20250707_115545_0.csv saved.
+2025-09-23 15:17:06,817 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:17:06,817 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 4115.bin, ending bin file : 9522.bin
+2025-09-23 15:17:06,827 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:17:06,828 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:18:25,707 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:18:25,712 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:18:25,713 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:18:25,777 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:18:26,008 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1146590959_20250707_163914_0.json saved.
+2025-09-23 15:18:26,941 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1146590959_20250707_163914_0.csv saved.
+2025-09-23 15:18:38,764 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:18:38,764 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 38.bin, ending bin file : 2913.bin
+2025-09-23 15:18:38,774 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:18:38,775 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:18:42,868 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:18:42,872 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:18:42,873 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:18:42,880 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:18:42,895 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1150901050_20250707_114440_0.json saved.
+2025-09-23 15:18:42,954 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1150901050_20250707_114440_0.csv saved.
+2025-09-23 15:18:54,813 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:18:54,813 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 3.bin, ending bin file : 2429.bin
+2025-09-23 15:18:54,828 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:18:54,829 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:18:59,302 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:18:59,308 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:18:59,308 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:18:59,317 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:18:59,337 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1161127221_20250707_114814_0.json saved.
+2025-09-23 15:18:59,420 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1161127221_20250707_114814_0.csv saved.
+2025-09-23 15:19:11,199 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:19:11,199 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 3.bin, ending bin file : 2888.bin
+2025-09-23 15:19:11,209 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:19:11,210 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:19:15,736 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:19:15,741 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:19:15,742 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:19:15,748 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:19:15,764 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1164423922_20250707_112148_0.json saved.
+2025-09-23 15:19:15,834 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1164423922_20250707_112148_0.csv saved.
+2025-09-23 15:19:27,785 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:19:27,785 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 30.bin, ending bin file : 2163.bin
+2025-09-23 15:19:27,797 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:19:27,798 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:19:31,350 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:19:31,355 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:19:31,355 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:19:31,360 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:19:31,373 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1184134799_20250707_121519_0.json saved.
+2025-09-23 15:19:31,426 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1184134799_20250707_121519_0.csv saved.
+2025-09-23 15:19:42,099 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:19:42,099 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 3658.bin, ending bin file : 4580.bin
+2025-09-23 15:19:42,109 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-09-23 15:19:42,109 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:19:57,109 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:19:57,114 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:19:57,115 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:19:57,131 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:19:57,183 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1204525472_20250707_184019_0.json saved.
+2025-09-23 15:19:57,382 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1204525472_20250707_184019_0.csv saved.
+2025-09-23 15:20:09,943 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:20:09,944 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 52.bin, ending bin file : 2033.bin
+2025-09-23 15:20:09,955 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:20:09,956 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:20:13,119 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:20:13,124 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:20:13,125 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:20:13,129 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:20:13,140 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1206681324_20250707_122046_0.json saved.
+2025-09-23 15:20:13,194 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1206681324_20250707_122046_0.csv saved.
+2025-09-23 15:20:24,784 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:20:24,785 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 92.bin, ending bin file : 2406.bin
+2025-09-23 15:20:24,794 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:20:24,795 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:20:28,331 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:20:28,336 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:20:28,336 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:20:28,344 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:20:28,356 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1219445391_20250707_115904_0.json saved.
+2025-09-23 15:20:28,408 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1219445391_20250707_115904_0.csv saved.
+2025-09-23 15:20:39,251 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:20:39,252 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 6.bin, ending bin file : 3253.bin
+2025-09-23 15:20:39,261 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:20:39,261 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:20:44,330 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:20:44,335 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:20:44,336 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:20:44,341 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:20:44,357 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1228977602_20250707_111759_0.json saved.
+2025-09-23 15:20:44,426 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1228977602_20250707_111759_0.csv saved.
+2025-09-23 15:20:56,410 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-09-23 15:20:56,411 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 17.bin, ending bin file : 2004.bin
+2025-09-23 15:20:56,431 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_HO
+2025-09-23 15:20:56,432 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-09-23 15:21:00,051 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-09-23 15:21:00,056 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-09-23 15:21:00,057 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-09-23 15:21:00,063 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-09-23 15:21:00,077 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - V297_456_1233533935_20250707_115152_0.json saved.
+2025-09-23 15:21:00,147 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - V297_456_1233533935_20250707_115152_0.csv saved.
+2025-10-08 09:06:18,414 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-10-08 09:06:18,417 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 292.bin, ending bin file : 1550.bin
+2025-10-08 09:06:18,673 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-10-08 09:06:18,674 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-10-08 09:06:40,860 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-10-08 09:06:40,866 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-10-08 09:06:40,867 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-10-08 09:06:40,896 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-10-08 09:06:40,936 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - C590_230_1005198583_20250718_193710_0.json saved.
+2025-10-08 09:06:41,182 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - C590_230_1005198583_20250718_193710_0.csv saved.
+2025-10-08 09:06:57,187 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-10-08 09:06:57,187 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 1541.bin, ending bin file : 1840.bin
+2025-10-08 09:06:57,203 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-10-08 09:06:57,205 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-10-08 09:07:02,196 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-10-08 09:07:02,202 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-10-08 09:07:02,202 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-10-08 09:07:02,210 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-10-08 09:07:02,231 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - C590_230_1019445223_20250718_162257_0.json saved.
+2025-10-08 09:07:02,330 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - C590_230_1019445223_20250718_162257_0.csv saved.
+2025-10-08 09:07:16,008 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-10-08 09:07:16,009 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 948.bin, ending bin file : 1256.bin
+2025-10-08 09:07:16,020 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-10-08 09:07:16,022 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-10-08 09:07:21,105 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-10-08 09:07:21,110 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-10-08 09:07:21,111 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-10-08 09:07:21,126 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-10-08 09:07:21,145 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - C590_230_1031128536_20250718_161712_0.json saved.
+2025-10-08 09:07:21,253 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - C590_230_1031128536_20250718_161712_0.csv saved.
+2025-10-08 09:07:35,043 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-10-08 09:07:35,044 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 5034.bin, ending bin file : 6240.bin
+2025-10-08 09:07:35,061 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-10-08 09:07:35,062 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-10-08 09:07:53,622 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-10-08 09:07:53,629 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-10-08 09:07:53,629 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-10-08 09:07:53,689 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-10-08 09:07:53,756 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - C590_230_1031722685_20250718_122010_0.json saved.
+2025-10-08 09:07:54,091 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - C590_230_1031722685_20250718_122010_0.csv saved.
+2025-10-08 09:08:09,321 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-10-08 09:08:09,321 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 2193.bin, ending bin file : 2647.bin
+2025-10-08 09:08:09,334 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-10-08 09:08:09,336 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-10-08 09:08:18,284 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-10-08 09:08:18,292 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-10-08 09:08:18,293 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-10-08 09:08:18,319 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-10-08 09:08:18,365 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - C590_230_1033562691_20250718_154840_0.json saved.
+2025-10-08 09:08:18,614 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - C590_230_1033562691_20250718_154840_0.csv saved.
+2025-10-08 09:08:33,302 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-10-08 09:08:33,303 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 2693.bin, ending bin file : 3148.bin
+2025-10-08 09:08:33,315 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-10-08 09:08:33,317 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-10-08 09:08:40,549 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-10-08 09:08:40,553 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-10-08 09:08:40,554 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-10-08 09:08:40,566 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-10-08 09:08:40,584 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - C590_230_1040508480_20250718_121535_0.json saved.
+2025-10-08 09:08:40,707 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - C590_230_1040508480_20250718_121535_0.csv saved.
+2025-10-08 09:08:52,166 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 382 - read_data function started in process 0
+2025-10-08 09:08:52,167 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 383 - starting bin file : 4877.bin, ending bin file : 5335.bin
+2025-10-08 09:08:52,176 - BIST-A-SubProcess-0 - INFO - mp4_generator.py - line 26 - Collection type: MPIC_DMS_Eye_Tracking_Gaze
+2025-10-08 09:08:52,177 - BIST-A-SubProcess-0 - DEBUG - data_processor.py - line 402 - Mp4Generator Object created in process 0
+2025-10-08 09:08:58,678 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 530 - MPIC Video Generation done. Releasing Video Generator Object
+2025-10-08 09:08:58,683 - BIST-A-SubProcess-0 - INFO - data_processor.py - line 535 - Saving dataframe.
+2025-10-08 09:08:58,683 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 86 - Converting metadata dictionary to dataframe
+2025-10-08 09:08:58,698 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 88 - Conversion successful
+2025-10-08 09:08:58,725 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 92 - C590_230_1064738404_20250718_115950_0.json saved.
+2025-10-08 09:08:58,836 - BIST-A-SubProcess-0 - INFO - metadata_db.py - line 94 - C590_230_1064738404_20250718_115950_0.csv saved.

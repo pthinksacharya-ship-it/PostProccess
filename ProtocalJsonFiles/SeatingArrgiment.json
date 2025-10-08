@@ -1,0 +1,412 @@
+{
+        "100": {
+                "258": {
+                        "comfort_seating_position": "True"
+                },
+                "259": {
+                        "Seat_Alignment": [1],
+                        "Side_Leaning_Position": [
+                                1
+                        ],
+                        "Forward_Leaning_Position": [
+                                2
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "260": {
+                        "Seat_Alignment": [3],
+                        "Side_Leaning_Position": [
+                                1
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "261": {
+                        "Seat_Alignment": [1],
+                        "Side_Leaning_Position": [
+                                2
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "262": {
+                        "Seat_Alignment": [3],
+                        "Side_Leaning_Position": [
+                                2
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "263": {
+                        "Seat_Alignment": [1],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "264": {
+                        "Seat_Alignment": [3],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "265": {
+                        "Seat_Alignment": [6],
+                        "Side_Leaning_Position": [
+                                1
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "266": {
+                        "Seat_Alignment": [6],
+                        "Side_Leaning_Position": [
+                                2
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "267": {
+                        "Seat_Alignment": [6],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "268": {
+                        "Seat_Alignment": [4],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "269": {
+                        "Seat_Alignment": [5],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "270": {
+                        "Seat_Alignment": [7],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "271": {
+                        "Seat_Alignment": [8],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "272": {
+                        "Seat_Alignment": [9],
+                        "Side_Leaning_Position": [
+                                3
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "273": {
+                        "Seat_Alignment": [8],
+                        "Side_Leaning_Position": [
+                                1,2,3,4,5
+                        ],
+                        "Forward_Leaning_Position": [
+                                1
+                        ],
+                        "comfort_seating_position": "False"
+                },
+                "274": {
+                        "comfort_seating_position": "True"
+                }
+        },
+        "101":{
+                "286":{
+                      "Seat_Alignment": [1],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "287":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [2]
+                },
+                "288":{
+                      "Seat_Alignment": [1],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [2]
+                },
+                "289":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [2]
+                },
+                "290":{
+                      "Seat_Alignment": [1],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [2]
+                },
+                "291":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [2]
+                },
+                "292":{
+                      "Seat_Alignment": [6],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1]
+                },
+                "293":{
+                      "Seat_Alignment": [6],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1]
+                },
+                "294":{
+                      "Seat_Alignment": [6],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "295":{
+                      "Seat_Alignment": [4],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "296":{
+                      "Seat_Alignment": [5],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "297":{
+                      "Seat_Alignment": [7],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "298":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "299":{
+                      "Seat_Alignment": [9],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "300":{
+                      "Seat_Alignment": [9],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "301":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "302":{
+                      "Seat_Alignment": [4],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "303":{
+                      "Seat_Alignment": [9],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "304":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [1,2,3,4,5],
+                      "Forward_Leaning_Position": [1]
+                }
+        },
+        "105":{
+                "17.3.1":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [2]
+                },
+                "17.3.2":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.3":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.4":{
+                      "Seat_Alignment": [6],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.5":{
+                      "Seat_Alignment": [6],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.6":{
+                       "Seat_Alignment": [6],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.7":{
+                      "Seat_Alignment": [4],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [2]
+                },
+                "17.3.8":{
+                      "Seat_Alignment": [4],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.9":{
+                      "Seat_Alignment": [4],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.10":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [2]
+                },
+                "17.3.11":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.12":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.13":{
+                      "Seat_Alignment": [2],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [2]
+                },
+                "17.3.14":{
+                       "Seat_Alignment": [2],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1]
+                },
+                "17.3.15":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [1,2,3,4],
+                      "Forward_Leaning_Position": [1]
+                }
+        },
+        "96":{
+                "13.3.1":{
+                      "Seat_Alignment": [5],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.2":{
+                      "Seat_Alignment": [5],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.3":{
+                      "Seat_Alignment": [5],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.4":{
+                      "Seat_Alignment": [2],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.5":{
+                      "Seat_Alignment": [2],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.6":{
+                      "Seat_Alignment": [2],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.7":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.8":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.9":{
+                      "Seat_Alignment": [3],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.10":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.11":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.12":{
+                      "Seat_Alignment": [8],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.13":{
+                      "Seat_Alignment": [7],
+                      "Side_Leaning_Position": [1],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.14":{
+                      "Seat_Alignment": [7],
+                      "Side_Leaning_Position": [2],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                },
+                "13.3.15":{
+                      "Seat_Alignment": [7],
+                      "Side_Leaning_Position": [3],
+                      "Forward_Leaning_Position": [1,2,3,4]
+                }
+        }
+
+}

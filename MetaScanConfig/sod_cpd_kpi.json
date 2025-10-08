@@ -1,0 +1,363 @@
+{
+    "SeatWithChildInChildSeat":{
+        "OnlyDriverChildInChildSeat":{
+            "lookup":[49],
+            "dbColumns":["Driver"],
+            "requirementNumber":["E_70.1", "E_70.2", "E_70.3"]
+        },
+        "OnlyCODriverChildInChildSeat":{
+            "lookup": [7],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_20", "E_21", "E_22", "E_23", "E_24", "E_55", "E_56", "E_57", "E_58"]
+        },
+        "OnlyCODriverChildInBoosterSeat":{
+            "lookup": [49],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_28", "E_29", "E_30", "E_31", "E_62", "E_64", "E_71.1", "E_71.2", "E_71.3", "E_71.4"]
+        },
+        "OnlyRearMiddleChildInChildSeat":{
+            "lookup": [7],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":[ "E_25", "E_59", "E_60", "E_61"]
+        },
+        "OnlyRearMiddleChildInBoosterSeat":{
+            "lookup": [49],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":["E_72.1", "E_72.2", "E_72.3"]
+        },
+        "DriverAndRearMiddleChildInChildSeat":{
+            "lookup": [7],
+            "dbColumns":["Driver","Passenger"],
+            "requirementNumber":["E_24"]
+        },
+        "DriverAndRearMiddleChildInBoosterSeat":{
+            "lookup": [7],
+            "dbColumns":["Driver","MiddlePassenger"],
+            "requirementNumber":["E_83"]
+        },
+        "PassangerAndMiddlePassangerChildInChildSeat":{
+            "lookup": [7],
+            "dbColumns":["Passenger","MiddlePassenger"],
+            "requirementNumber":["E_27", "E_65"]
+        },
+        "DriverAndPassangerAndMiddlePassangerChildInChildSeat":{
+            "lookup": [7],
+            "dbColumns":["Driver","Passenger","MiddlePassenger"],
+            "requirementNumber":["E_82"]
+        }
+    },
+    "SeatWithAdultChildOccupantHoldingObjectsOrChildSeats":{
+        "OnlyDriverAdultChild":{
+            "lookup":[2,3],
+            "dbColumns":["Driver"],
+            "requirementNumber":["E_1.2", "E_2.1", "E_2.2","E_4.1", "E_37","E_34","E_40","E_41","E_54","E_70.3"]
+        },
+        "OnlyPassangerchildInBossterSeat":{
+            "lookup":[49],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_71.4"]
+        },
+        "OnlyPassangerAdultChild":{
+            "lookup":[2,3],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_1.2","E_2.1","E_2.2","E_4.1","E_37","E_4.2","E_29","E_31","E_44"]
+        },
+        "OnlyMiddlepassengerAdultChild":{
+            "lookup":[2,3],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":["E_8.2","E_9"]
+        },
+        "DriverPassagerAdultChild":{
+            "lookup":[2,3],
+            "dbColumns":["Driver","Passenger"],
+            "requirementNumber":["E_11.1", "E_12","E_45"]
+        },
+        "DriverMiddlepassengerAdultChild":{
+            "lookup":[2,3],
+            "dbColumns":["Driver","MiddlePassenger"],
+            "requirementNumber":["E_13.2", "E_14.1", "E_14.2"]
+        },
+        "PassangerMiddlepassengerAdultChild":{
+            "lookup":[2,3],
+            "dbColumns":["Passenger","MiddlePassenger"],
+            "requirementNumber":["E_15.3","E_16"]
+        },
+        "DriverPassangerMiddlepassangerAdultChild":{
+            "lookup":[2,3],
+            "dbColumns":["Driver","Passenger","MiddlePassenger"],
+            "requirementNumber":["E_17.2", "E_50.2","E_51"]
+        }
+    },
+    "SeatingScenariosAdultChild":{
+        "OnlyDriverSeatingScenariosAdultChildOne":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["Driver"],
+            "requirementNumber":["E_1.1", "E_1.2", "E_2.1", "E_2.2", "E_7.2", "E_34", "E_35", "E_36", "E_37", "E_38", "E_39", "E_40", "E_41"],
+            "numberOfParticipantId":1
+        },
+        "OnlyDriverSeatingScenariosAdultChildTwo":{
+            "lookup":[3,7,49],
+            "dbColumns":["Driver"],
+            "requirementNumber":["E_1.1", "E_1.2", "E_2.1", "E_2.2", "E_7.2", "E_34", "E_35", "E_36", "E_37", "E_38", "E_39", "E_40", "E_41"],
+            "numberOfParticipantId":1
+        },
+        "OnlyPassangerSeatingScenariosAdultChildOne":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_3.1", "E_3.2", "E_3.3", "E_4.1", "E_4.2", "E_5", "E_5.1", "E_5.2", "E_6"],
+            "numberOfParticipantId":1
+        },
+        "OnlyPassangerSeatingScenariosAdultChildTwo":{
+            "lookup":[3,7,49],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_55", "E_56", "E_57", "E_58", "E_71.1", "E_71.2", "E_71.3", "E_71.4", "E_73"],
+            "numberOfParticipantId":1
+        },
+        "OnlyPassangerWithTwoChildrenSeatingScenariosAdultChild":{
+            "lookup":[50],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_63"],
+            "numberOfParticipantId":2
+        },
+        "OnlyMiddlepassangerSeatingScenariosAdultChildOne":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":["E_7.3", "E_8.1", "E_8.2", "E_9" , "E_10.1" , "E_10.2"],
+            "numberOfParticipantId":1
+        },
+        "OnlyMiddlepassangerSeatingScenariosAdultChildTwo":{
+            "lookup":[3,7,49],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":["E_59", "E_60", "E_61", "E_72.1", "E_72.2", "E_72.3"],
+            "numberOfParticipantId":1
+        },
+        "DriverPassangerSeatingScenariosAdultChildOne":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["Driver","Passenger"],
+            "requirementNumber":["E_32", "E_11.1", "E_11.2", "E_11.3", "E_12", "E_20", "E_21", "E_22", "E_23" , "E_24", "E_28", "E_29", "E_30", "E_31", "E_42", "E_43", "E_44", "E_45", "E_46", "E_48", "E_49", "E_33","E_33.2", "E_53"],
+            "numberOfParticipantId":2
+        },
+        "DriverPassangerSeatingScenariosAdultChildTwo":{
+            "lookup":[3,7,49],
+            "dbColumns":["Driver","Passenger"],
+            "requirementNumber":["E_62"],
+            "numberOfParticipantId":2
+        },
+        "DriverMiddlepassangerSeatingScenariosAdultChildOne":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["Driver","MiddlePassenger"],
+            "requirementNumber":["E_13.1", "E_13.2", "E_14.1", "E_14.2", "E_47", "E_25"],
+            "numberOfParticipantId":2
+        },
+        "PassangerMiddleSeatingScenariosAdultChildOne":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["Passenger","MiddlePassenger"],
+            "requirementNumber":["E_15.1", "E_15.2", "E_15.3", "E_16"],
+            "numberOfParticipantId":2
+        },
+        "PassangerMiddleSeatingScenariosAdultChildTwo":{
+            "lookup":[3,7,49],
+            "dbColumns":["Passenger","MiddlePassenger"],
+            "requirementNumber":["E_64"],
+            "numberOfParticipantId":2
+        },
+        "DriverPassangerMiddlepassangerSeatingScenariosAdultChildOne":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["Driver","Passenger","MiddlePassenger"],
+            "requirementNumber":["E_17.1", "E_17.2", "E_18", "E_27", "E_50.1", "E_50.2", "E_51", "E_52"],
+            "numberOfParticipantId":3
+        },
+        "DriverPassangerMiddlepassangerSeatingScenariosAdultChildTwo":{
+            "lookup":[3,7,49],
+            "dbColumns":["Driver","Passenger","MiddlePassenger"],
+            "requirementNumber":["E_65"],
+            "numberOfParticipantId":3
+        },
+        "MiddleLeftRightPassangerSeatingScenariosAdultChild":{
+            "lookup":[2,3,7,49],
+            "dbColumns":["MiddlePassenger","RightPassenger", "LeftPassenger"],
+            "requirementNumber":["E_19"],
+            "numberOfParticipantId":3
+        },
+        "FrontmiddlepassangerSeatingScenariosAdultChild":{
+            "lookup":[3,7,49],
+            "dbColumns":["Front_MiddlePassenger"],
+            "requirementNumber":["E_74", "E_75"],
+            "numberOfParticipantId":1
+        },
+        "OnlyPassangeSeatingScenariosAdultChild":{
+            "lookup":[48,8],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_26"],
+            "numberOfParticipantId":2
+        },
+        "DriverFrontmiddleSeatingScenariosAdultChild":{
+            "lookup":[3,7,49],
+            "dbColumns":["Driver","Front_MiddlePassenger"],
+            "requirementNumber":["E_76"],
+            "numberOfParticipantId":2
+        },
+        "PassangerFrontmiddleSeatingScenariosAdultChild":{
+            "lookup":[3,7,49],
+            "dbColumns":["Passenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_77"],
+            "numberOfParticipantId":2
+        },
+        "MiddlepassangerFrontmiddleSeatingScenariosAdultChild":{
+            "lookup":[3,7,49],
+            "dbColumns":["MiddlePassenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_78"],
+            "numberOfParticipantId":2
+        },
+        "DriverPassangerFrontmiddleSeatingScenariosAdultChild":{
+            "lookup":[3,7,49],
+            "dbColumns":["Driver","Passenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_79"],
+            "numberOfParticipantId":3
+        },
+        "DriverPassangerMiddlepassangerFrontpassangerScenariosAdultChild":{
+            "lookup":[3,7,49],
+            "dbColumns":["Driver","Passenger","MiddlePassenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_80", "E_81", "E_82", "E_83"],
+            "numberOfParticipantId":4
+        }
+    },
+    "ChildAgeMappingForCpdKpi":{
+        "OnlyDriverChildAgeMappingForCpdKpi4-6":{
+            "lookup":[3],
+            "dbColumns":["Driver"],
+            "requirementNumber":["E_54"],
+            "ages":[4,5,6]
+        },
+        "OnlyDriverChildAgeMappingForCpdKpi6-12":{
+            "lookup":[3],
+            "dbColumns":["Driver"],
+            "requirementNumber":["E_70.1","E_70.2", "E_70.3"],
+            "ages":[6,7,8,9,10,11,12]
+        },
+        "OnlyPassangerChildAgeMapping2-6":{
+            "lookup":[3],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_55","E_56","E_57"],
+            "ages":[2,3,4,5,6]
+        },
+        "OnlyPassangerChildAgeMapping0-2":{
+            "lookup":[3],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_58"],
+            "ages":[0,1,2]
+        },
+        "OnlyPassangerChildAgeMapping6-12":{
+            "lookup":[3],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_71.1","E_71.2","E_71.3","E_71.4"],
+            "ages":[6,7,8,9,10,11,12]
+        },
+        "OnlyPassangerChildAgeMapping0-6":{
+            "lookup":[3],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_73"],
+            "ages":[0,1,2,3,4,5,6]
+        },
+        "OnlyPassangerWithTwoChildernChildAgeMapping2-6":{
+            "lookup":[3],
+            "dbColumns":["Passenger"],
+            "requirementNumber":["E_73"],
+            "ages":[0,1,2,3,4,5,6]
+        },
+        "OnlyMiddlepassangerChildAgeMapping2-6":{
+            "lookup":[3],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":["E_59","E_60"],
+            "ages":[0,1,2,3,4,5,6]
+        },
+        "OnlyMiddlepassangerChildAgeMapping0-2":{
+            "lookup":[3],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":["E_61"],
+            "ages":[0,1,2]
+        },
+        "OnlyMiddlepassangerChildAgeMapping6-12":{
+            "lookup":[3],
+            "dbColumns":["MiddlePassenger"],
+            "requirementNumber":["E_72.1","E_72.2","E_72.3"],
+            "ages":[6,7,8,9,10,11,12]
+        },
+        "DriverPassangerChildAgeMapping2-6":{
+            "lookup":[3],
+            "dbColumns":["Driver","Passenger"],
+            "requirementNumber":["E_62"],
+            "ages":[2,3,4,5,6]
+        },
+        "PassangerMiddleChildAgeMapping2-6":{
+            "lookup":[3],
+            "dbColumns":["Passenger","MiddlePassenger"],
+            "requirementNumber":["E_62"],
+            "ages":[2,3,4,5,6]
+        },
+        "DriverPassangerMiddleChildAgeMapping0-6":{
+            "lookup":[3],
+            "dbColumns":["Driver","Passenger","MiddlePassenger"],
+            "requirementNumber":["E_65"],
+            "ages":[0,1,2,3,4,5,6]
+        },
+        "FrontmiddlepassangerChildAgeMapping2-4":{
+            "lookup":[3],
+            "dbColumns":["Front_MiddlePassenger"],
+            "requirementNumber":["E_74"],
+            "ages":[2,3,4]
+        },
+        "FrontmiddlepassangerChildAgeMapping0-4":{
+            "lookup":[3],
+            "dbColumns":["Front_MiddlePassenger"],
+            "requirementNumber":["E_75"],
+            "ages":[0,1,2,3,4]
+        },
+        "DriverFrontpassangerChildAgeMapping0-2-4":{
+            "lookup":[3],
+            "dbColumns":["Driver","Front_MiddlePassenger"],
+            "requirementNumber":["E_76"],
+            "ages":[0,1,2,3,4]
+        },
+        "PassangerFrontpassangerChildAgeMapping0-2-4":{
+            "lookup":[3],
+            "dbColumns":["Passenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_77"],
+            "ages":[0,1,2,3,4]
+        },
+        "MiddlepassangerFrontpassangerChildAgeMapping0-2-4":{
+            "lookup":[3],
+            "dbColumns":["MiddlePassenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_78"],
+            "ages":[0,1,2,3,4]
+        },
+        "DriverPassangerFrontpassangerChildAgeMapping0-2-4":{
+            "lookup":[3],
+            "dbColumns":["Driver","Passenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_79"],
+            "ages":[0,1,2,3,4]
+        },
+        "DriverPassangerMiddlepassangerFrontpassangerChildAgeMapping0-2-4":{
+            "lookup":[3],
+            "dbColumns":["Driver","Passenger","MiddlePassenger","Front_MiddlePassenger"],
+            "requirementNumber":["E_80","E_81","E_82","E_83"],
+            "ages":[0,1,2]
+        }
+    },
+    "Objects":{
+        "Driver": ["E_4.1","E_4.2", "E_16", "E_71.4","E_72.1","E_72.2","E_72.3", "E_2.1","E_2.2", "E_34"],
+        "Co-Driver": ["E_14.1","E_14.2", "E_35","E_47","E_69", "E_2.1","E_2.2", "E_34"],
+        "RearMiddle": ["E_12", "E_42"]
+    },
+    "ChildSeats":{
+        "Co-Driver": ["E_7", "E_7.1","E_7.2","E_7.3", "E_20", "E_21", "E_22", "E_23", "E_24"],
+        "RearMiddle": ["E_25"]
+       },
+    "combined_dict":{
+        "Passenger": {"req_list": ["E_7", "E_7.1", "E_7.2", "E_7.3", "E_20", "E_21", "E_22", "E_23", "E_24"], "column": "Co-Driver"},
+        "MiddlePassenger": {"req_list": ["E_25"], "column": "RearMiddle"},
+        "LeftPassenger": {"req_list": [], "column": ""},
+        "RightPassenger": {"req_list": [], "column": ""},
+        "Front_MiddlePassenger": {"req_list": [], "column": ""}
+    }
+}

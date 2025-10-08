@@ -1,0 +1,111 @@
+QWidget {
+background-color: #2b2b2b;
+color: white;
+font-size: 14px;
+}
+QCheckBox {
+spacing: 10px;
+font-size: 14px;
+padding: 5px;
+border-radius: 5px;
+}
+QCheckBox::indicator:checked {
+border: 2px solid green;
+background: green;
+border-radius: 5px;
+}
+
+QMessageBox {
+background-color: #1e1e1e;       /* dark background */
+color: #f0f0f0;                  /* text color */
+border-radius: 12px;
+}
+QMessageBox QLabel {
+color: #f0f0f0;
+background-color: #1e1e1e;
+font-size: 12pt;
+padding: 8px;
+}
+QMessageBox QPushButton {
+background-color: #0078d7;       /* modern blue */
+color: white;
+font-size: 11pt;
+padding: 6px 20px;
+border-radius: 8px;
+}
+QMessageBox QPushButton:hover {
+background-color: #1493ff;
+}
+QMessageBox QPushButton:pressed {
+background-color: #005a9e;
+}
+QPushButton {
+background-color: #555;
+color: white;
+font-size: 20px;
+border-radius: 8px;
+font-weight: bold;
+padding: 30px;
+}
+QCalendarWidget QSpinBox {
+    background-color: black;
+    color: white;
+    selection-background-color: white;
+    selection-color: black;
+    border: none;
+}
+QCalendarWidget QAbstractItemView:enabled {
+color: Black;          /* Days text color */
+selection-background-color: #0078d7; /* Highlight selected day */
+selection-color: white; /* Selected day text */
+}
+QCalendarWidget QWidget#qt_calendar_navigationbar {
+background-color: Black;   /* Month/Year header background */
+}
+QCalendarWidget QWidget {
+background-color: White;
+color: Black
+
+}
+QCalendarWidget QToolButton {
+color: white;              /* Arrows + Month name text */
+background-color: black;
+border: none;
+}
+QCalendarWidget QToolButton:hover {
+background-color: #333;    /* Hover effect */
+}
+QWidget {
+font-size: 24px;
+font-weight: bold;
+}
+QPushButton:hover {
+background-color: #777;
+}
+QTableWidget {
+background-color: black;
+color: white;
+gridline-color: gray;
+}
+QHeaderView::section {
+background-color: #222222;
+color: white;
+font-weight: bold;
+padding: 4px;
+border: 1px solid #444444;
+}
+QTableWidget::item:selected {
+background-color: #555555;
+color: yellow;
+}
+QProgressBar {
+border: 2px solid grey;
+border-radius: 5px; /* Optional: for rounded corners */
+text-align: center; /* Centers the text */
+color : green
+}
+
+QProgressBar::chunk {
+background-color: cerulean;
+margin: 2px; /* Adds some spacing between the chunk and the border */
+}

@@ -1,0 +1,1476 @@
+the vid path is  C:\Users\ACHARPR\Desktop\V297_456_1063799546_20250707_174030/Videos
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '31', 'Ethnicity': 'American & European (Caucasian)', 'Gender': 'female', 'Height': '166', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_147', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1069646936_20250707_190333', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '731', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '14.1.3', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:\Users\ACHARPR\Desktop\V297_456_1069646936_20250707_190333/Videos
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1017534443_20250707_113941/Videos
+what is the function doing ['V297_456_1017534443_20250707_113941_0.mp4', 'V297_456_1017534443_20250707_113941_1.mp4', 'V297_456_1017534443_20250707_113941_2.mp4', 'V297_456_1017534443_20250707_113941_3.mp4']
+what is the function doing ['V297_456_1017534443_20250707_113941_0.mp4', 'V297_456_1017534443_20250707_113941_1.mp4', 'V297_456_1017534443_20250707_113941_2.mp4', 'V297_456_1017534443_20250707_113941_3.mp4']
+what is the function doing ['V297_456_1017534443_20250707_113941_0.mp4', 'V297_456_1017534443_20250707_113941_1.mp4', 'V297_456_1017534443_20250707_113941_2.mp4', 'V297_456_1017534443_20250707_113941_3.mp4']
+what is the function doing ['V297_456_1017534443_20250707_113941_0.mp4', 'V297_456_1017534443_20250707_113941_1.mp4', 'V297_456_1017534443_20250707_113941_2.mp4', 'V297_456_1017534443_20250707_113941_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1019518843_20250707_111314', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '2716', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '1', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'NA', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'Mobile_Phone', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.2', 'RightEye_Power': '', 'Seat_Alignment': '8', 'Side_Leaning_Position': '2', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'SUNGLASS_5'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1019518843_20250707_111314/Videos
+what is the function doing ['V297_456_1019518843_20250707_111314_0.mp4', 'V297_456_1019518843_20250707_111314_1.mp4', 'V297_456_1019518843_20250707_111314_2.mp4', 'V297_456_1019518843_20250707_111314_3.mp4']
+what is the function doing ['V297_456_1019518843_20250707_111314_0.mp4', 'V297_456_1019518843_20250707_111314_1.mp4', 'V297_456_1019518843_20250707_111314_2.mp4', 'V297_456_1019518843_20250707_111314_3.mp4']
+what is the function doing ['V297_456_1019518843_20250707_111314_0.mp4', 'V297_456_1019518843_20250707_111314_1.mp4', 'V297_456_1019518843_20250707_111314_2.mp4', 'V297_456_1019518843_20250707_111314_3.mp4']
+what is the function doing ['V297_456_1019518843_20250707_111314_0.mp4', 'V297_456_1019518843_20250707_111314_1.mp4', 'V297_456_1019518843_20250707_111314_2.mp4', 'V297_456_1019518843_20250707_111314_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '26', 'Ethnicity': 'African', 'Gender': 'female', 'Height': '168', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_146', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1058127381_20250707_173639', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '2608', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '7.1.3', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1058127381_20250707_173639/Videos
+what is the function doing ['V297_456_1058127381_20250707_173639_0.mp4', 'V297_456_1058127381_20250707_173639_1.mp4', 'V297_456_1058127381_20250707_173639_2.mp4', 'V297_456_1058127381_20250707_173639_3.mp4']
+what is the function doing ['V297_456_1058127381_20250707_173639_0.mp4', 'V297_456_1058127381_20250707_173639_1.mp4', 'V297_456_1058127381_20250707_173639_2.mp4', 'V297_456_1058127381_20250707_173639_3.mp4']
+what is the function doing ['V297_456_1058127381_20250707_173639_0.mp4', 'V297_456_1058127381_20250707_173639_1.mp4', 'V297_456_1058127381_20250707_173639_2.mp4', 'V297_456_1058127381_20250707_173639_3.mp4']
+what is the function doing ['V297_456_1058127381_20250707_173639_0.mp4', 'V297_456_1058127381_20250707_173639_1.mp4', 'V297_456_1058127381_20250707_173639_2.mp4', 'V297_456_1058127381_20250707_173639_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '31', 'Ethnicity': 'American & European (Caucasian)', 'Gender': 'female', 'Height': '166', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_147', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1058392969_20250707_184655', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1031', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '9.1.1', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1058392969_20250707_184655/Videos
+what is the function doing ['V297_456_1058392969_20250707_184655_0.mp4', 'V297_456_1058392969_20250707_184655_1.mp4', 'V297_456_1058392969_20250707_184655_2.mp4', 'V297_456_1058392969_20250707_184655_3.mp4']
+what is the function doing ['V297_456_1058392969_20250707_184655_0.mp4', 'V297_456_1058392969_20250707_184655_1.mp4', 'V297_456_1058392969_20250707_184655_2.mp4', 'V297_456_1058392969_20250707_184655_3.mp4']
+what is the function doing ['V297_456_1058392969_20250707_184655_0.mp4', 'V297_456_1058392969_20250707_184655_1.mp4', 'V297_456_1058392969_20250707_184655_2.mp4', 'V297_456_1058392969_20250707_184655_3.mp4']
+what is the function doing ['V297_456_1058392969_20250707_184655_0.mp4', 'V297_456_1058392969_20250707_184655_1.mp4', 'V297_456_1058392969_20250707_184655_2.mp4', 'V297_456_1058392969_20250707_184655_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '26', 'Ethnicity': 'African', 'Gender': 'female', 'Height': '168', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_146', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1063799546_20250707_174030', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '656', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.1.3', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1063799546_20250707_174030/Videos
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+what is the function doing ['V297_456_1063799546_20250707_174030_0.mp4', 'V297_456_1063799546_20250707_174030_1.mp4', 'V297_456_1063799546_20250707_174030_2.mp4', 'V297_456_1063799546_20250707_174030_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '31', 'Ethnicity': 'American & European (Caucasian)', 'Gender': 'female', 'Height': '166', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_147', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1069646936_20250707_190333', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '731', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '14.1.3', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1069646936_20250707_190333/Videos
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+what is the function doing ['V297_456_1069646936_20250707_190333_0.mp4', 'V297_456_1069646936_20250707_190333_1.mp4', 'V297_456_1069646936_20250707_190333_2.mp4', 'V297_456_1069646936_20250707_190333_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '26', 'Ethnicity': 'African', 'Gender': 'female', 'Height': '168', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_146', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1074504667_20250707_165214', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1330', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '5.1.2', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1074504667_20250707_165214/Videos
+what is the function doing ['V297_456_1074504667_20250707_165214_0.mp4', 'V297_456_1074504667_20250707_165214_1.mp4', 'V297_456_1074504667_20250707_165214_2.mp4', 'V297_456_1074504667_20250707_165214_3.mp4']
+what is the function doing ['V297_456_1074504667_20250707_165214_0.mp4', 'V297_456_1074504667_20250707_165214_1.mp4', 'V297_456_1074504667_20250707_165214_2.mp4', 'V297_456_1074504667_20250707_165214_3.mp4']
+what is the function doing ['V297_456_1074504667_20250707_165214_0.mp4', 'V297_456_1074504667_20250707_165214_1.mp4', 'V297_456_1074504667_20250707_165214_2.mp4', 'V297_456_1074504667_20250707_165214_3.mp4']
+what is the function doing ['V297_456_1074504667_20250707_165214_0.mp4', 'V297_456_1074504667_20250707_165214_1.mp4', 'V297_456_1074504667_20250707_165214_2.mp4', 'V297_456_1074504667_20250707_165214_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1083114150_20250707_104857', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '2219', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '1', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'NA', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.2', 'RightEye_Power': '', 'Seat_Alignment': '3', 'Side_Leaning_Position': '5', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1083114150_20250707_104857/Videos
+what is the function doing ['V297_456_1083114150_20250707_104857_0.mp4', 'V297_456_1083114150_20250707_104857_1.mp4', 'V297_456_1083114150_20250707_104857_2.mp4', 'V297_456_1083114150_20250707_104857_3.mp4']
+what is the function doing ['V297_456_1083114150_20250707_104857_0.mp4', 'V297_456_1083114150_20250707_104857_1.mp4', 'V297_456_1083114150_20250707_104857_2.mp4', 'V297_456_1083114150_20250707_104857_3.mp4']
+what is the function doing ['V297_456_1083114150_20250707_104857_0.mp4', 'V297_456_1083114150_20250707_104857_1.mp4', 'V297_456_1083114150_20250707_104857_2.mp4', 'V297_456_1083114150_20250707_104857_3.mp4']
+what is the function doing ['V297_456_1083114150_20250707_104857_0.mp4', 'V297_456_1083114150_20250707_104857_1.mp4', 'V297_456_1083114150_20250707_104857_2.mp4', 'V297_456_1083114150_20250707_104857_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '31', 'Ethnicity': 'American & European (Caucasian)', 'Gender': 'female', 'Height': '166', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_147', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1086683681_20250707_185927', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '833', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '5.1.3', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1086683681_20250707_185927/Videos
+what is the function doing ['V297_456_1086683681_20250707_185927_0.mp4', 'V297_456_1086683681_20250707_185927_1.mp4', 'V297_456_1086683681_20250707_185927_2.mp4', 'V297_456_1086683681_20250707_185927_3.mp4']
+what is the function doing ['V297_456_1086683681_20250707_185927_0.mp4', 'V297_456_1086683681_20250707_185927_1.mp4', 'V297_456_1086683681_20250707_185927_2.mp4', 'V297_456_1086683681_20250707_185927_3.mp4']
+what is the function doing ['V297_456_1086683681_20250707_185927_0.mp4', 'V297_456_1086683681_20250707_185927_1.mp4', 'V297_456_1086683681_20250707_185927_2.mp4', 'V297_456_1086683681_20250707_185927_3.mp4']
+what is the function doing ['V297_456_1086683681_20250707_185927_0.mp4', 'V297_456_1086683681_20250707_185927_1.mp4', 'V297_456_1086683681_20250707_185927_2.mp4', 'V297_456_1086683681_20250707_185927_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '31', 'Ethnicity': 'American & European (Caucasian)', 'Gender': 'female', 'Height': '166', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_147', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1088572670_20250707_190104', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1020', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '2.1.3', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1088572670_20250707_190104/Videos
+what is the function doing ['V297_456_1088572670_20250707_190104_0.mp4', 'V297_456_1088572670_20250707_190104_1.mp4', 'V297_456_1088572670_20250707_190104_2.mp4', 'V297_456_1088572670_20250707_190104_3.mp4']
+what is the function doing ['V297_456_1088572670_20250707_190104_0.mp4', 'V297_456_1088572670_20250707_190104_1.mp4', 'V297_456_1088572670_20250707_190104_2.mp4', 'V297_456_1088572670_20250707_190104_3.mp4']
+what is the function doing ['V297_456_1088572670_20250707_190104_0.mp4', 'V297_456_1088572670_20250707_190104_1.mp4', 'V297_456_1088572670_20250707_190104_2.mp4', 'V297_456_1088572670_20250707_190104_3.mp4']
+what is the function doing ['V297_456_1088572670_20250707_190104_0.mp4', 'V297_456_1088572670_20250707_190104_1.mp4', 'V297_456_1088572670_20250707_190104_2.mp4', 'V297_456_1088572670_20250707_190104_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1103824394_20250707_122333', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '141', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '1', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'NA', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.1', 'RightEye_Power': '', 'Seat_Alignment': '5', 'Side_Leaning_Position': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1103824394_20250707_122333/Videos
+what is the function doing ['V297_456_1103824394_20250707_122333_0.mp4', 'V297_456_1103824394_20250707_122333_1.mp4', 'V297_456_1103824394_20250707_122333_2.mp4', 'V297_456_1103824394_20250707_122333_3.mp4']
+what is the function doing ['V297_456_1103824394_20250707_122333_0.mp4', 'V297_456_1103824394_20250707_122333_1.mp4', 'V297_456_1103824394_20250707_122333_2.mp4', 'V297_456_1103824394_20250707_122333_3.mp4']
+what is the function doing ['V297_456_1103824394_20250707_122333_0.mp4', 'V297_456_1103824394_20250707_122333_1.mp4', 'V297_456_1103824394_20250707_122333_2.mp4', 'V297_456_1103824394_20250707_122333_3.mp4']
+what is the function doing ['V297_456_1103824394_20250707_122333_0.mp4', 'V297_456_1103824394_20250707_122333_1.mp4', 'V297_456_1103824394_20250707_122333_2.mp4', 'V297_456_1103824394_20250707_122333_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1114463408_20250707_115545', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1931', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '2', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'White', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.12', 'RightEye_Power': '', 'Seat_Alignment': '3', 'Side_Leaning_Position': '3', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1114463408_20250707_115545/Videos
+what is the function doing ['V297_456_1114463408_20250707_115545_0.mp4', 'V297_456_1114463408_20250707_115545_1.mp4', 'V297_456_1114463408_20250707_115545_2.mp4', 'V297_456_1114463408_20250707_115545_3.mp4']
+what is the function doing ['V297_456_1114463408_20250707_115545_0.mp4', 'V297_456_1114463408_20250707_115545_1.mp4', 'V297_456_1114463408_20250707_115545_2.mp4', 'V297_456_1114463408_20250707_115545_3.mp4']
+what is the function doing ['V297_456_1114463408_20250707_115545_0.mp4', 'V297_456_1114463408_20250707_115545_1.mp4', 'V297_456_1114463408_20250707_115545_2.mp4', 'V297_456_1114463408_20250707_115545_3.mp4']
+what is the function doing ['V297_456_1114463408_20250707_115545_0.mp4', 'V297_456_1114463408_20250707_115545_1.mp4', 'V297_456_1114463408_20250707_115545_2.mp4', 'V297_456_1114463408_20250707_115545_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '26', 'Ethnicity': 'African', 'Gender': 'female', 'Height': '168', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_146', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1146590959_20250707_163914', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '5269', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '1.1.2', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1146590959_20250707_163914/Videos
+what is the function doing ['V297_456_1146590959_20250707_163914_0.mp4', 'V297_456_1146590959_20250707_163914_1.mp4', 'V297_456_1146590959_20250707_163914_2.mp4', 'V297_456_1146590959_20250707_163914_3.mp4']
+what is the function doing ['V297_456_1146590959_20250707_163914_0.mp4', 'V297_456_1146590959_20250707_163914_1.mp4', 'V297_456_1146590959_20250707_163914_2.mp4', 'V297_456_1146590959_20250707_163914_3.mp4']
+what is the function doing ['V297_456_1146590959_20250707_163914_0.mp4', 'V297_456_1146590959_20250707_163914_1.mp4', 'V297_456_1146590959_20250707_163914_2.mp4', 'V297_456_1146590959_20250707_163914_3.mp4']
+what is the function doing ['V297_456_1146590959_20250707_163914_0.mp4', 'V297_456_1146590959_20250707_163914_1.mp4', 'V297_456_1146590959_20250707_163914_2.mp4', 'V297_456_1146590959_20250707_163914_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1150901050_20250707_114440', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '2248', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '2', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'White', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.8', 'RightEye_Power': '', 'Seat_Alignment': '4', 'Side_Leaning_Position': '2', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'Opaque_Sunglass_7'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1150901050_20250707_114440/Videos
+what is the function doing ['V297_456_1150901050_20250707_114440_0.mp4', 'V297_456_1150901050_20250707_114440_1.mp4', 'V297_456_1150901050_20250707_114440_2.mp4', 'V297_456_1150901050_20250707_114440_3.mp4']
+what is the function doing ['V297_456_1150901050_20250707_114440_0.mp4', 'V297_456_1150901050_20250707_114440_1.mp4', 'V297_456_1150901050_20250707_114440_2.mp4', 'V297_456_1150901050_20250707_114440_3.mp4']
+what is the function doing ['V297_456_1150901050_20250707_114440_0.mp4', 'V297_456_1150901050_20250707_114440_1.mp4', 'V297_456_1150901050_20250707_114440_2.mp4', 'V297_456_1150901050_20250707_114440_3.mp4']
+what is the function doing ['V297_456_1150901050_20250707_114440_0.mp4', 'V297_456_1150901050_20250707_114440_1.mp4', 'V297_456_1150901050_20250707_114440_2.mp4', 'V297_456_1150901050_20250707_114440_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1161127221_20250707_114814', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '2048', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '2', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'White', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.9', 'RightEye_Power': '', 'Seat_Alignment': '4', 'Side_Leaning_Position': '3', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'SUNGLASS_4'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1161127221_20250707_114814/Videos
+what is the function doing ['V297_456_1161127221_20250707_114814_0.mp4', 'V297_456_1161127221_20250707_114814_1.mp4', 'V297_456_1161127221_20250707_114814_2.mp4', 'V297_456_1161127221_20250707_114814_3.mp4']
+what is the function doing ['V297_456_1161127221_20250707_114814_0.mp4', 'V297_456_1161127221_20250707_114814_1.mp4', 'V297_456_1161127221_20250707_114814_2.mp4', 'V297_456_1161127221_20250707_114814_3.mp4']
+what is the function doing ['V297_456_1161127221_20250707_114814_0.mp4', 'V297_456_1161127221_20250707_114814_1.mp4', 'V297_456_1161127221_20250707_114814_2.mp4', 'V297_456_1161127221_20250707_114814_3.mp4']
+what is the function doing ['V297_456_1161127221_20250707_114814_0.mp4', 'V297_456_1161127221_20250707_114814_1.mp4', 'V297_456_1161127221_20250707_114814_2.mp4', 'V297_456_1161127221_20250707_114814_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1164423922_20250707_112148', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '2370', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '1', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'NA', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.4', 'RightEye_Power': '', 'Seat_Alignment': '6', 'Side_Leaning_Position': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1164423922_20250707_112148/Videos
+what is the function doing ['V297_456_1164423922_20250707_112148_0.mp4', 'V297_456_1164423922_20250707_112148_1.mp4', 'V297_456_1164423922_20250707_112148_2.mp4', 'V297_456_1164423922_20250707_112148_3.mp4']
+what is the function doing ['V297_456_1164423922_20250707_112148_0.mp4', 'V297_456_1164423922_20250707_112148_1.mp4', 'V297_456_1164423922_20250707_112148_2.mp4', 'V297_456_1164423922_20250707_112148_3.mp4']
+what is the function doing ['V297_456_1164423922_20250707_112148_0.mp4', 'V297_456_1164423922_20250707_112148_1.mp4', 'V297_456_1164423922_20250707_112148_2.mp4', 'V297_456_1164423922_20250707_112148_3.mp4']
+what is the function doing ['V297_456_1164423922_20250707_112148_0.mp4', 'V297_456_1164423922_20250707_112148_1.mp4', 'V297_456_1164423922_20250707_112148_2.mp4', 'V297_456_1164423922_20250707_112148_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1184134799_20250707_121519', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1857', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '1', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'NA', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'Mobile_Phone, Bottles_1, Napkin', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.16', 'RightEye_Power': '', 'Seat_Alignment': '5', 'Side_Leaning_Position': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': "SUBJECT'S_OWN_GLASS"}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1184134799_20250707_121519/Videos
+what is the function doing ['V297_456_1184134799_20250707_121519_0.mp4', 'V297_456_1184134799_20250707_121519_1.mp4', 'V297_456_1184134799_20250707_121519_2.mp4', 'V297_456_1184134799_20250707_121519_3.mp4']
+what is the function doing ['V297_456_1184134799_20250707_121519_0.mp4', 'V297_456_1184134799_20250707_121519_1.mp4', 'V297_456_1184134799_20250707_121519_2.mp4', 'V297_456_1184134799_20250707_121519_3.mp4']
+what is the function doing ['V297_456_1184134799_20250707_121519_0.mp4', 'V297_456_1184134799_20250707_121519_1.mp4', 'V297_456_1184134799_20250707_121519_2.mp4', 'V297_456_1184134799_20250707_121519_3.mp4']
+what is the function doing ['V297_456_1184134799_20250707_121519_0.mp4', 'V297_456_1184134799_20250707_121519_1.mp4', 'V297_456_1184134799_20250707_121519_2.mp4', 'V297_456_1184134799_20250707_121519_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '31', 'Ethnicity': 'American & European (Caucasian)', 'Gender': 'female', 'Height': '166', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_147', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1204525472_20250707_184019', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1583', 'Environment': 'Dusk', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '20.1.4', 'RightEye_Power': '', 'SeatREST_position': 'Middle', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Evening', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1204525472_20250707_184019/Videos
+what is the function doing ['V297_456_1204525472_20250707_184019_0.mp4', 'V297_456_1204525472_20250707_184019_1.mp4', 'V297_456_1204525472_20250707_184019_2.mp4', 'V297_456_1204525472_20250707_184019_3.mp4']
+what is the function doing ['V297_456_1204525472_20250707_184019_0.mp4', 'V297_456_1204525472_20250707_184019_1.mp4', 'V297_456_1204525472_20250707_184019_2.mp4', 'V297_456_1204525472_20250707_184019_3.mp4']
+what is the function doing ['V297_456_1204525472_20250707_184019_0.mp4', 'V297_456_1204525472_20250707_184019_1.mp4', 'V297_456_1204525472_20250707_184019_2.mp4', 'V297_456_1204525472_20250707_184019_3.mp4']
+what is the function doing ['V297_456_1204525472_20250707_184019_0.mp4', 'V297_456_1204525472_20250707_184019_1.mp4', 'V297_456_1204525472_20250707_184019_2.mp4', 'V297_456_1204525472_20250707_184019_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1206681324_20250707_122046', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1733', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '2', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'NA', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'Masquerade', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.11', 'RightEye_Power': '', 'Seat_Alignment': '3', 'Side_Leaning_Position': '2', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1206681324_20250707_122046/Videos
+what is the function doing ['V297_456_1206681324_20250707_122046_0.mp4', 'V297_456_1206681324_20250707_122046_1.mp4', 'V297_456_1206681324_20250707_122046_2.mp4', 'V297_456_1206681324_20250707_122046_3.mp4']
+what is the function doing ['V297_456_1206681324_20250707_122046_0.mp4', 'V297_456_1206681324_20250707_122046_1.mp4', 'V297_456_1206681324_20250707_122046_2.mp4', 'V297_456_1206681324_20250707_122046_3.mp4']
+what is the function doing ['V297_456_1206681324_20250707_122046_0.mp4', 'V297_456_1206681324_20250707_122046_1.mp4', 'V297_456_1206681324_20250707_122046_2.mp4', 'V297_456_1206681324_20250707_122046_3.mp4']
+what is the function doing ['V297_456_1206681324_20250707_122046_0.mp4', 'V297_456_1206681324_20250707_122046_1.mp4', 'V297_456_1206681324_20250707_122046_2.mp4', 'V297_456_1206681324_20250707_122046_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1219445391_20250707_115904', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1909', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '1', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'Black', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.13', 'RightEye_Power': '', 'Seat_Alignment': '2', 'Side_Leaning_Position': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1219445391_20250707_115904/Videos
+what is the function doing ['V297_456_1219445391_20250707_115904_0.mp4', 'V297_456_1219445391_20250707_115904_1.mp4', 'V297_456_1219445391_20250707_115904_2.mp4', 'V297_456_1219445391_20250707_115904_3.mp4']
+what is the function doing ['V297_456_1219445391_20250707_115904_0.mp4', 'V297_456_1219445391_20250707_115904_1.mp4', 'V297_456_1219445391_20250707_115904_2.mp4', 'V297_456_1219445391_20250707_115904_3.mp4']
+what is the function doing ['V297_456_1219445391_20250707_115904_0.mp4', 'V297_456_1219445391_20250707_115904_1.mp4', 'V297_456_1219445391_20250707_115904_2.mp4', 'V297_456_1219445391_20250707_115904_3.mp4']
+what is the function doing ['V297_456_1219445391_20250707_115904_0.mp4', 'V297_456_1219445391_20250707_115904_1.mp4', 'V297_456_1219445391_20250707_115904_2.mp4', 'V297_456_1219445391_20250707_115904_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1228977602_20250707_111759', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '2655', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '1', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'NA', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.3', 'RightEye_Power': '', 'Seat_Alignment': '8', 'Side_Leaning_Position': '3', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1228977602_20250707_111759/Videos
+what is the function doing ['V297_456_1228977602_20250707_111759_0.mp4', 'V297_456_1228977602_20250707_111759_1.mp4', 'V297_456_1228977602_20250707_111759_2.mp4', 'V297_456_1228977602_20250707_111759_3.mp4']
+what is the function doing ['V297_456_1228977602_20250707_111759_0.mp4', 'V297_456_1228977602_20250707_111759_1.mp4', 'V297_456_1228977602_20250707_111759_2.mp4', 'V297_456_1228977602_20250707_111759_3.mp4']
+what is the function doing ['V297_456_1228977602_20250707_111759_0.mp4', 'V297_456_1228977602_20250707_111759_1.mp4', 'V297_456_1228977602_20250707_111759_2.mp4', 'V297_456_1228977602_20250707_111759_3.mp4']
+what is the function doing ['V297_456_1228977602_20250707_111759_0.mp4', 'V297_456_1228977602_20250707_111759_1.mp4', 'V297_456_1228977602_20250707_111759_2.mp4', 'V297_456_1228977602_20250707_111759_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '25', 'Beards': 'NA', 'Body_Type': 'Thin', 'Ethnicity': 'Asians (South-East)', 'Gender': 'female', 'HairLength': 'long hair', 'Height': '158', 'Occupied_By': 'Adult', 'ParticipantID': 'VAIHI_145', 'Seat_Type': 'Driver', 'isInTrainSet': 'Validate'}], 'recording_tab': {'Camera_Version': 'Centerfill-C1', 'CarID': 'V297_456', 'CarRecordingID': 'V297_456_1233533935_20250707_115152', 'Colletion_type': 'MPIC_DMS_HO', 'Comments': '', 'Date': '2025-07-07', 'DurationIn_frames': '1926', 'Environment': 'Dawn', 'Face_Clothing': 'NA', 'Forward_Leaning_Position': '2', 'Interior': 'Black', 'LeftEye_Power': '', 'Mask_Color': 'Black', 'Mask_Material': 'NA', 'Neck_Covering': 'NA', 'OtherObjects': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.3.10', 'RightEye_Power': '', 'Seat_Alignment': '3', 'Side_Leaning_Position': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'SUNGLASS_4'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\Tests_0000\V297_456_1233533935_20250707_115152/Videos
+what is the function doing ['V297_456_1233533935_20250707_115152_0.mp4', 'V297_456_1233533935_20250707_115152_1.mp4', 'V297_456_1233533935_20250707_115152_2.mp4', 'V297_456_1233533935_20250707_115152_3.mp4']
+what is the function doing ['V297_456_1233533935_20250707_115152_0.mp4', 'V297_456_1233533935_20250707_115152_1.mp4', 'V297_456_1233533935_20250707_115152_2.mp4', 'V297_456_1233533935_20250707_115152_3.mp4']
+what is the function doing ['V297_456_1233533935_20250707_115152_0.mp4', 'V297_456_1233533935_20250707_115152_1.mp4', 'V297_456_1233533935_20250707_115152_2.mp4', 'V297_456_1233533935_20250707_115152_3.mp4']
+what is the function doing ['V297_456_1233533935_20250707_115152_0.mp4', 'V297_456_1233533935_20250707_115152_1.mp4', 'V297_456_1233533935_20250707_115152_2.mp4', 'V297_456_1233533935_20250707_115152_3.mp4']
+Compressing C:/Users/ACHARPR/Desktop/1013\Tests_0000 : C:/Users/ACHARPR/Desktop/1013\Tests_0000.7z
+Running: C:\Program Files\7-Zip\7z.exe a -t7z C:/Users/ACHARPR/Desktop/1013\Tests_0000.7z C:/Users/ACHARPR/Desktop/1013\Tests_0000 -pW -mhe=on -mx=3 -mmt=on
+Compression started...
+Compression complete in 41.9 minutes
+Cleaning up thread...
+the vid path is  C:/Users/ACHARPR/Desktop/1013\2025-07-18\C590_230_1005198583_20250718_193710/Videos
+what is the function doing ['C590_230_1005198583_20250718_193710_0.mp4', 'C590_230_1005198583_20250718_193710_1.mp4', 'C590_230_1005198583_20250718_193710_2.mp4', 'C590_230_1005198583_20250718_193710_3.mp4']
+what is the function doing ['C590_230_1005198583_20250718_193710_0.mp4', 'C590_230_1005198583_20250718_193710_1.mp4', 'C590_230_1005198583_20250718_193710_2.mp4', 'C590_230_1005198583_20250718_193710_3.mp4']
+what is the function doing ['C590_230_1005198583_20250718_193710_0.mp4', 'C590_230_1005198583_20250718_193710_1.mp4', 'C590_230_1005198583_20250718_193710_2.mp4', 'C590_230_1005198583_20250718_193710_3.mp4']
+what is the function doing ['C590_230_1005198583_20250718_193710_0.mp4', 'C590_230_1005198583_20250718_193710_1.mp4', 'C590_230_1005198583_20250718_193710_2.mp4', 'C590_230_1005198583_20250718_193710_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '40', 'Ethnicity': 'African', 'Gender': 'female', 'Height': '168', 'Occupied_By': 'Adult', 'ParticipantID': 'MTO_1054', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'D', 'CarID': 'C590_230', 'CarRecordingID': 'C590_230_1019445223_20250718_162257', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-18', 'DurationIn_frames': '670', 'Environment': 'Dawn', 'Eye_Makeup': 'Medium', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '18.1.2', 'RightEye_Power': '', 'Seat_Alignment': '5', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Afternoon', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\2025-07-18\C590_230_1019445223_20250718_162257/Videos
+what is the function doing ['C590_230_1019445223_20250718_162257_0.mp4', 'C590_230_1019445223_20250718_162257_1.mp4', 'C590_230_1019445223_20250718_162257_2.mp4', 'C590_230_1019445223_20250718_162257_3.mp4']
+what is the function doing ['C590_230_1019445223_20250718_162257_0.mp4', 'C590_230_1019445223_20250718_162257_1.mp4', 'C590_230_1019445223_20250718_162257_2.mp4', 'C590_230_1019445223_20250718_162257_3.mp4']
+what is the function doing ['C590_230_1019445223_20250718_162257_0.mp4', 'C590_230_1019445223_20250718_162257_1.mp4', 'C590_230_1019445223_20250718_162257_2.mp4', 'C590_230_1019445223_20250718_162257_3.mp4']
+what is the function doing ['C590_230_1019445223_20250718_162257_0.mp4', 'C590_230_1019445223_20250718_162257_1.mp4', 'C590_230_1019445223_20250718_162257_2.mp4', 'C590_230_1019445223_20250718_162257_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '40', 'Ethnicity': 'African', 'Gender': 'female', 'Height': '168', 'Occupied_By': 'Adult', 'ParticipantID': 'MTO_1054', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'D', 'CarID': 'C590_230', 'CarRecordingID': 'C590_230_1031128536_20250718_161712', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-18', 'DurationIn_frames': '1037', 'Environment': 'Dawn', 'Eye_Makeup': 'Medium', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '10.1.2', 'RightEye_Power': '', 'Seat_Alignment': '5', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Afternoon', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\2025-07-18\C590_230_1031128536_20250718_161712/Videos
+what is the function doing ['C590_230_1031128536_20250718_161712_0.mp4', 'C590_230_1031128536_20250718_161712_1.mp4', 'C590_230_1031128536_20250718_161712_2.mp4', 'C590_230_1031128536_20250718_161712_3.mp4']
+what is the function doing ['C590_230_1031128536_20250718_161712_0.mp4', 'C590_230_1031128536_20250718_161712_1.mp4', 'C590_230_1031128536_20250718_161712_2.mp4', 'C590_230_1031128536_20250718_161712_3.mp4']
+what is the function doing ['C590_230_1031128536_20250718_161712_0.mp4', 'C590_230_1031128536_20250718_161712_1.mp4', 'C590_230_1031128536_20250718_161712_2.mp4', 'C590_230_1031128536_20250718_161712_3.mp4']
+what is the function doing ['C590_230_1031128536_20250718_161712_0.mp4', 'C590_230_1031128536_20250718_161712_1.mp4', 'C590_230_1031128536_20250718_161712_2.mp4', 'C590_230_1031128536_20250718_161712_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '33', 'Ethnicity': 'African', 'Gender': 'male', 'Height': '184', 'Occupied_By': 'Adult', 'ParticipantID': 'MTO_1053', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'D', 'CarID': 'C590_230', 'CarRecordingID': 'C590_230_1031722685_20250718_122010', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-18', 'DurationIn_frames': '2228', 'Environment': 'Dawn', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '11.1.3', 'RightEye_Power': '', 'Seat_Alignment': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\2025-07-18\C590_230_1031722685_20250718_122010/Videos
+what is the function doing ['C590_230_1031722685_20250718_122010_0.mp4', 'C590_230_1031722685_20250718_122010_1.mp4', 'C590_230_1031722685_20250718_122010_2.mp4', 'C590_230_1031722685_20250718_122010_3.mp4']
+what is the function doing ['C590_230_1031722685_20250718_122010_0.mp4', 'C590_230_1031722685_20250718_122010_1.mp4', 'C590_230_1031722685_20250718_122010_2.mp4', 'C590_230_1031722685_20250718_122010_3.mp4']
+what is the function doing ['C590_230_1031722685_20250718_122010_0.mp4', 'C590_230_1031722685_20250718_122010_1.mp4', 'C590_230_1031722685_20250718_122010_2.mp4', 'C590_230_1031722685_20250718_122010_3.mp4']
+what is the function doing ['C590_230_1031722685_20250718_122010_0.mp4', 'C590_230_1031722685_20250718_122010_1.mp4', 'C590_230_1031722685_20250718_122010_2.mp4', 'C590_230_1031722685_20250718_122010_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '40', 'Ethnicity': 'African', 'Gender': 'female', 'Height': '168', 'Occupied_By': 'Adult', 'ParticipantID': 'MTO_1054', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'C2', 'CarID': 'C590_230', 'CarRecordingID': 'C590_230_1033562691_20250718_154840', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-18', 'DurationIn_frames': '1140', 'Environment': 'Dawn', 'Eye_Makeup': 'Medium', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.1.1', 'RightEye_Power': '', 'Seat_Alignment': '5', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Afternoon', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\2025-07-18\C590_230_1033562691_20250718_154840/Videos
+what is the function doing ['C590_230_1033562691_20250718_154840_0.mp4', 'C590_230_1033562691_20250718_154840_1.mp4', 'C590_230_1033562691_20250718_154840_2.mp4', 'C590_230_1033562691_20250718_154840_3.mp4']
+what is the function doing ['C590_230_1033562691_20250718_154840_0.mp4', 'C590_230_1033562691_20250718_154840_1.mp4', 'C590_230_1033562691_20250718_154840_2.mp4', 'C590_230_1033562691_20250718_154840_3.mp4']
+what is the function doing ['C590_230_1033562691_20250718_154840_0.mp4', 'C590_230_1033562691_20250718_154840_1.mp4', 'C590_230_1033562691_20250718_154840_2.mp4', 'C590_230_1033562691_20250718_154840_3.mp4']
+what is the function doing ['C590_230_1033562691_20250718_154840_0.mp4', 'C590_230_1033562691_20250718_154840_1.mp4', 'C590_230_1033562691_20250718_154840_2.mp4', 'C590_230_1033562691_20250718_154840_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '33', 'Ethnicity': 'African', 'Gender': 'male', 'Height': '184', 'Occupied_By': 'Adult', 'ParticipantID': 'MTO_1053', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'D', 'CarID': 'C590_230', 'CarRecordingID': 'C590_230_1040508480_20250718_121535', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-18', 'DurationIn_frames': '2216', 'Environment': 'Dawn', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '9.1.3', 'RightEye_Power': '', 'Seat_Alignment': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\2025-07-18\C590_230_1040508480_20250718_121535/Videos
+what is the function doing ['C590_230_1040508480_20250718_121535_0.mp4', 'C590_230_1040508480_20250718_121535_1.mp4', 'C590_230_1040508480_20250718_121535_2.mp4', 'C590_230_1040508480_20250718_121535_3.mp4']
+what is the function doing ['C590_230_1040508480_20250718_121535_0.mp4', 'C590_230_1040508480_20250718_121535_1.mp4', 'C590_230_1040508480_20250718_121535_2.mp4', 'C590_230_1040508480_20250718_121535_3.mp4']
+what is the function doing ['C590_230_1040508480_20250718_121535_0.mp4', 'C590_230_1040508480_20250718_121535_1.mp4', 'C590_230_1040508480_20250718_121535_2.mp4', 'C590_230_1040508480_20250718_121535_3.mp4']
+what is the function doing ['C590_230_1040508480_20250718_121535_0.mp4', 'C590_230_1040508480_20250718_121535_1.mp4', 'C590_230_1040508480_20250718_121535_2.mp4', 'C590_230_1040508480_20250718_121535_3.mp4']
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the stats is {'AcquiTool_Version': 'A4.1.12_offline_prod', 'participant_tab': [{'Age': '33', 'Ethnicity': 'African', 'Gender': 'male', 'Height': '184', 'Occupied_By': 'Adult', 'ParticipantID': 'MTO_1053', 'Seat_Type': 'Driver', 'isInTrainSet': 'Train'}], 'recording_tab': {'Camera_Version': 'D', 'CarID': 'C590_230', 'CarRecordingID': 'C590_230_1064738404_20250718_115950', 'Colletion_type': 'MPIC_DMS_Eye_Tracking_Gaze', 'Comments': '', 'Date': '2025-07-18', 'DurationIn_frames': '1679', 'Environment': 'Dawn', 'Eye_Makeup': 'No Make Up', 'Eye_Power': 'NA', 'Face_Clothing': 'NA', 'Interior': 'Black', 'LeftEye_Power': '', 'Optical_GlassType': 'NA', 'RecordingScenario_State': 'Indoor Static', 'Recording_Tool': 'GT-Star', 'Requirement_Number': '16.1.2', 'RightEye_Power': '', 'Seat_Alignment': '1', 'SteeringStyle': 'left hand drive', 'Sunroof_Status': 'Closed', 'Time_Of_Day': 'Morning', 'sunglasses_ID': 'NA'}}
+WARNING :: Please initialize with initialize() method before using ... 
+
+Expected inputs :
+:param wcs_offset: Expected input True/False
+:param R_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,3)
+:param T_Chessboard_to_MPICCameraOpenCV: Expected input as numpy array of size (3,1)
+:param R_VCS_to_MPICCameraCAD: Expected input Camera_Yaw, Camera_Pitch, Camera_Roll as numpy array of size (3,1) in Degrees
+:param T_VCS_to_MPICCameraCAD: Expected input Camera_x, Camera_y, Camera_z as numpy array of size (3,1)
+:param R_MPICCameraOpenCV_to_MPICCameraCAD:
+:param T_MPICCameraOpenCV_to_MPICCameraCAD:
+:param R_Chessboard_to_KinectCameraColor:
+:param T_Chessboard_to_KinectCameraColor:
+:param R_KinectCameraColor_to_KinectCameraDepth:
+:param T_KinectCameraColor_to_KinectCameraDepth:
+:param R_OptiTrack_to_Chessboard:
+:param T_OptiTrack_to_Chessboard:
+:param yaw_Sme_at_OptiNeutral:
+:param pitch_Sme_at_OptiNeutral:
+:param roll_Sme_at_OptiNeutral:
+:param worldmodel_data:
+:param flip:
+:param img_size:
+:param HD:
+the vid path is  C:/Users/ACHARPR/Desktop/1013\2025-07-18\C590_230_1064738404_20250718_115950/Videos
+what is the function doing ['C590_230_1064738404_20250718_115950_0.mp4', 'C590_230_1064738404_20250718_115950_1.mp4', 'C590_230_1064738404_20250718_115950_2.mp4', 'C590_230_1064738404_20250718_115950_3.mp4']
+what is the function doing ['C590_230_1064738404_20250718_115950_0.mp4', 'C590_230_1064738404_20250718_115950_1.mp4', 'C590_230_1064738404_20250718_115950_2.mp4', 'C590_230_1064738404_20250718_115950_3.mp4']
+what is the function doing ['C590_230_1064738404_20250718_115950_0.mp4', 'C590_230_1064738404_20250718_115950_1.mp4', 'C590_230_1064738404_20250718_115950_2.mp4', 'C590_230_1064738404_20250718_115950_3.mp4']
+what is the function doing ['C590_230_1064738404_20250718_115950_0.mp4', 'C590_230_1064738404_20250718_115950_1.mp4', 'C590_230_1064738404_20250718_115950_2.mp4', 'C590_230_1064738404_20250718_115950_3.mp4']
